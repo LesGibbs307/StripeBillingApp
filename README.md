@@ -19,11 +19,11 @@ The project brief, README, ignore rules, and PR template establish the project f
 
 The final documentation stage adds the [Git workflow](CONTRIBUTING.md), [delivery record](docs/pull-request-plan.md), and [mentor-review checklist](docs/sprint-1-review.md).
 
-## Current architecture image
+## Architecture (C4)
 
-![RepRise component view](docs/architecture/RepRise.jpg)
+![RepRise system context](docs/architecture/c4/01-L1-system-context.png)
 
-[Open RepRise.jpg](docs/architecture/RepRise.jpg) for the supplied component and subscription sign-up mockup. The [written architecture notes](docs/architecture/README.md) and Sprint 1 requirements describe the earlier one-time-payment design and have not yet been reconciled with this image.
+The [C4 diagrams](docs/architecture/c4/README.md) show RepRise at four levels: system context, containers, a view of every component, and a code diagram for each component. The [written architecture notes](docs/architecture/README.md) and Sprint 1 requirements describe the earlier one-time-payment design and have not yet been reconciled with these diagrams.
 
 ## Current status
 

@@ -1,13 +1,13 @@
 # RepRise — architecture
-## Current component view
+## C4 diagrams
 
-![RepRise component view](RepRise.jpg)
+![RepRise system context](c4/01-L1-system-context.png)
 
-[Open RepRise.jpg](RepRise.jpg). This is the supplied subscription-onboarding mockup, including Account, Auth, Financial, Email and Audit Log components.
+See [all C4 diagrams](c4/README.md): system context, containers, a view of every component (Auth, Account, Financial, Coaching, Email, Audit Log) and a code diagram for each component.
 
 ## Earlier design notes
 
-The written design below describes the earlier one-time-payment MVP. It has not yet been reconciled with the subscription-onboarding image. No feature implementation or runtime verification is claimed.
+The written design below describes the earlier one-time-payment MVP. It has not yet been reconciled with the C4 diagrams. No feature implementation or runtime verification is claimed.
 **Scope authority:** [Requirements](../requirements.md) and [eight stories](../stories/README.md).
 
 ## Stack and deployment
