@@ -1,6 +1,6 @@
 # Billing module
 
-> Earlier one-time-payment design. See the [current component image](RepRise.jpg) for the subscription-onboarding mockup; these written details have not yet been reconciled with it.
+> Earlier one-time-payment design. See the [C4 diagrams](c4/README.md) for the current subscription and coaching design; these written details have not yet been reconciled with them.
 [Architecture index](README.md) · **Owner:** US-04 through US-08, FR-04/05
 
 Owns a PaymentRequest aggregate and WebhookEvent receipts. One request is one purchase of one service, quantity one. A separate Payment table is unnecessary for the MVP: the request stores the single successful provider payment reference. Do not create Subscription, Plan, Membership, Invoice or Refund models.
